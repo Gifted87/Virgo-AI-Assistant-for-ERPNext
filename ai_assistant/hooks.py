@@ -1,0 +1,6 @@
+app_name = "ai_assistant"
+app_title = "AI Assistant"
+app_publisher = "Community"
+app_description = "AI Database Assistant for ERPNext."
+app_email = "info@example.com"
+app_license = "mit"
